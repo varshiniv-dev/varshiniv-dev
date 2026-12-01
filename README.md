@@ -1,39 +1,29 @@
 <div align="center">
 
-  <!-- Animated Hero Banner (Tokyo Night Theme) -->
-  <a href="https://github.com">
-    <img src="https://vercel.app" width="100%" alt="Varshini V Header Banner" />
-  </a>
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:171126,50:352052,100:7956A8&text=VARSHINI%20V&fontColor=F3E9FF&fontSize=62&fontAlignY=45&desc=Building%20ideas%20into%20meaningful%20software.&descAlignY=65&descSize=17&animation=fadeIn" />
 
-  <!-- Typing SVG Subtitle -->
-  <a href="https://git.io">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+<br/>
 
-  <br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=C9A7FF&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate+%F0%9F%92%BB;Exploring+AI%2FML+%26+Generative+AI+%F0%9F%A4%96;Building+Web+%26+Backend+Applications+%E2%9C%A8;Learning.+Experimenting.+Creating.+%F0%9F%8C%B1" alt="Typing SVG" />
 
-  <!-- Status Pill Badges -->
-  <p>
-    <img src="https://shields.io" alt="Education" />
-    <img src="https://shields.io" alt="Focus" />
-    <img src="https://shields.io" alt="Mindset" />
-  </p>
+<br/><br/>
 
-  <!-- Social & Action Pill Buttons -->
-  <p>
-    <a href="https://linkedin.com">
-      <img src="https://shields.io" alt="LinkedIn" />
-    </a>
-    <a href="https://github.io">
-      <img src="https://shields.io" alt="Portfolio" />
-    </a>
-    <a href="https://google.com">
-      <img src="https://shields.io" alt="Resume" />
-    </a>
-    <a href="mailto:varshiniv.dev@gmail.com">
-      <img src="https://shields.io" alt="Email" />
-    </a>
-  </p>
+<a href="https://www.linkedin.com/in/varshini-v-cs">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-BB9AF7?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://varshiniv.dev">
+<img src="https://img.shields.io/badge/Portfolio-Explore-9D7CD8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="mailto:Varshiniv.dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say_Hello-C0A0E8?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CSE%20Undergraduate-GMIT-211A32?style=flat-square" />
+<img src="https://img.shields.io/badge/Focus-AI%20%26%20Software%20Development-352052?style=flat-square" />
+<img src="https://img.shields.io/badge/Mindset-Build%20%7C%20Learn%20%7C%20Create-49316B?style=flat-square" />
 
 </div>
 
@@ -41,159 +31,193 @@
 
 ## ✦ About Me
 
-<img align="right" width="280" src="https://giphy.com" alt="Coding Animation" />
+<img align="right" width="190" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-I'm **Varshini V**, a Computer Science & Engineering undergraduate at **GMIT, Mandya**, based in **Bangalore, Karnataka, India** 📍.
+Hey! I'm **Varshini V**, a Computer Science and Engineering undergraduate at **G Madegowda Institute of Technology, Mandya, Karnataka, India.**
 
-I enjoy turning creative ideas into interactive web experiences and exploring how **Python, Machine Learning, and Generative AI** solve real-world problems.
+I'm interested in building software that combines technology, creativity, and practical problem-solving.
 
-- 🎨 **Design-Driven:** Passionate about clean interfaces, interactive experiences, and thoughtful product design.
-- 🌱 **Currently Learning:** `Node.js`, `Express`, and `PostgreSQL` to build end-to-end full-stack apps.
-- 🔭 **Exploring:** Ideas for smart student productivity tools and gamified learning platforms.
-- ⚡ **Fun Fact:** I love combining aesthetics with code—whether it's a gamified editor or a sleek dashboard.
+I enjoy exploring different areas of development — from designing interactive web experiences to experimenting with machine learning models and AI-powered applications.
+
+- ✨ Interested in **Artificial Intelligence, Machine Learning & Generative AI**.
+- 💻 Building applications with **Python, JavaScript and web technologies**.
+- 🧠 Exploring **RAG, AI tools, APIs and backend development**.
+- 🎨 I love thoughtful UI design and creative digital experiences.
+- 🌱 Learning through projects, experiments, internships and hackathons.
 
 <br clear="right"/>
 
+> *I believe the best way to learn technology is to build with it.*
+
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
-### ❖ Languages & Markup
+### Languages
+
 <p>
-  <img src="https://skillicons.dev" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
 </p>
 
-`Python` · `JavaScript` · `HTML5` · `CSS3` · `SQL`
+### Frameworks & Libraries
 
-### ❖ Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev" alt="Frameworks" />
-  <img src="https://shields.io" height="46" alt="Streamlit" />
-  <img src="https://shields.io" height="46" alt="Pandas" />
-  <img src="https://shields.io" height="46" alt="NumPy" />
+<img src="https://skillicons.dev/icons?i=flask,fastapi,react,nodejs" />
 </p>
 
-`React` · `Flask` · `Streamlit` · `Pandas` · `NumPy`
+### AI / ML & Data
 
-### ❖ IDEs, Databases & Developer Tools
 <p>
-  <img src="https://skillicons.dev" alt="Tools" />
+<img src="https://img.shields.io/badge/Machine%20Learning-Exploring-8B6BB1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-A78BFA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-Exploring-6D5A91?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-7654A5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NumPy-Computing-8B75B8?style=for-the-badge" />
 </p>
 
-`VS Code` · `Git` · `GitHub` · `SQLite`
+### Databases & Developer Tools
 
-### ❖ Core Foundations
-`Retrieval-Augmented Generation (RAG)` · `Vector Search (FAISS)` · `REST APIs` · `UI/UX Prototyping` · `Data Analysis`
+<p>
+<img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode,postman" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
+A few things I've been working on.
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <!-- Project Card 1 -->
-      <a href="https://github.com/05_pdf_rag_bot">
-        <img src="https://vercel.app" width="100%" />
-      </a>
-      <h3>🤖 Ask My PDF Bot</h3>
-      <p><sub>AI-POWERED RAG APPLICATION</sub></p>
-      <p>Upload any PDF document and ask natural-language questions powered by semantic vector retrieval.</p>
-      <p>
-        <code>Python</code> <code>Streamlit</code> <code>FAISS</code> <code>SentenceTransformers</code>
-      </p>
-      <p>
-        <a href="https://github.com/05_pdf_rag_bot"><img src="https://shields.io" /></a>
-        <a href="https://streamlit.app"><img src="https://shields.io" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <!-- Project Card 2 -->
-      <a href="https://github.com/codexquest">
-        <img src="https://vercel.app" width="100%" />
-      </a>
-      <h3>🎮 CodexQuest</h3>
-      <p><sub>GAMIFIED CODING PLATFORM</sub></p>
-      <p>Interactive coding-learning platform with quests, XP progression, badges, and an embedded Monaco editor.</p>
-      <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Monaco Editor</code>
-      </p>
-      <p>
-        <a href="https://github.com/codexquest"><img src="https://shields.io" /></a>
-        <a href="https://github.io"><img src="https://shields.io" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <!-- Project Card 3 -->
-      <a href="https://github.com/campus-transport-management-system">
-        <img src="https://vercel.app" width="100%" />
-      </a>
-      <h3>🚌 Campus Transport System</h3>
-      <p><sub>FULL-STACK FLASK DASHBOARD</sub></p>
-      <p>Dashboard concept for campus bus monitoring, simulated live GPS updates, delay estimates, and emergency alerts.</p>
-      <p>
-        <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>JavaScript</code>
-      </p>
-      <p>
-        <a href="https://github.com/campus-transport-management-system"><img src="https://shields.io" /></a>
-        <a href="https://onrender.com"><img src="https://shields.io" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <!-- Project Card 4 -->
-      <a href="https://github.com/InterestVerse-Community-Platform">
-        <img src="https://vercel.app" width="100%" />
-      </a>
-      <h3>🌐 InterestVerse</h3>
-      <p><sub>COMMUNITY WEB PLATFORM</sub></p>
-      <p>Interest-based community discovery platform built during college technical training to connect peers.</p>
-      <p>
-        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
-      </p>
-      <p>
-        <a href="https://github.com/InterestVerse-Community-Platform"><img src="https://shields.io" /></a>
-        <a href="https://github.io"><img src="https://shields.io" /></a>
-      </p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 AgriConnect AI
+
+**AI-assisted agricultural market connectivity**
+
+A platform concept designed to help farmers compare market opportunities using estimated net returns after transportation and handling costs.
+
+`Python` `FastAPI` `SQLite` `JavaScript`
+
+<a href="https://github.com/varshiniv-dev/hackathon">↗ View Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Ask My PDF Bot
+
+**AI-powered document question answering**
+
+A RAG-based application that processes PDF documents, creates vector embeddings and retrieves relevant context for natural-language questions.
+
+`Python` `Streamlit` `FAISS` `NLP`
+
+<a href="https://github.com/varshiniv-dev/05_pdf_rag_bot">↗ View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎮 CodexQuest
+
+**Gamified programming-learning platform**
+
+An interactive learning experience featuring coding quests, XP progression, achievements and an embedded code editor.
+
+`HTML` `CSS` `JavaScript` `Monaco Editor`
+
+<a href="https://github.com/varshiniv-dev/codexquest">↗ View Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚌 Campus Transport System
+
+**Campus bus monitoring prototype**
+
+A Flask-based dashboard concept featuring simulated GPS updates, route monitoring, delay estimates and emergency alerts.
+
+`Python` `Flask` `SQLite` `JavaScript`
+
+<a href="https://github.com/varshiniv-dev/campus-transport-management-system">↗ View Repository</a>
+
+</td>
+</tr>
 </table>
 
-<details>
-  <summary><b>▸ ✦ Expand Project Features & Technical Highlights</b></summary>
-  <br/>
-  <ul>
-    <li><b>Ask My PDF Bot:</b> Extracts PDF text, splits into overlapping chunks, embeds via <code>SentenceTransformers</code>, and indexes in <code>FAISS</code> for fast Q&A.</li>
-    <li><b>CodexQuest:</b> Integrates VS Code's <code>Monaco Editor</code> directly in the browser with client-side XP tracking and badge unlocks.</li>
-    <li><b>Campus Transport System:</b> Built with <code>Flask</code> & <code>SQLite</code>; simulates bus routes, traffic delays, and campus emergency broadcasts.</li>
-    <li><b>InterestVerse:</b> Responsive multi-page UI built with semantic <code>HTML5</code>, custom <code>CSS3</code> layouts, and vanilla <code>JavaScript</code>.</li>
-  </ul>
-</details>
+---
+
+## 🧠 AI & Machine Learning Projects
+
+During my AI internship, I worked on practical machine-learning prototypes across different domains.
+
+| Project | Domain | Focus |
+|:---|:---|:---|
+| 🛡️ Fraud Detection | FinTech | Classification and imbalanced datasets |
+| 💰 Dynamic Pricing | E-Commerce | Demand-based pricing analysis |
+| 🩺 Medical Image AI | Healthcare | Image preprocessing and classification |
+| 📈 Demand Forecasting | Analytics | Time-series analysis and forecasting |
+
+<sub>These projects were developed for learning and demonstration using demo/synthetic datasets.</sub>
 
 ---
 
-## 🧠 AI & Machine Learning Internship Prototypes
+## 📊 GitHub Analytics
 
-During my AI internship, I built end-to-end machine learning prototypes using demo and synthetic datasets:
+<div align="center">
 
-| Prototype | Domain | Key Focus |
-| :--- | :--- | :--- |
-| **🛡️ Fraud Detection** | FinTech / Security | Risk classification, imbalanced dataset handling, and precision-recall evaluation |
-Use code with caution.
-| 💰 Dynamic Pricing | E-Commerce / Economics | Predictive pricing optimization based on demand variables |
-| 🩺 Medical Image Classification | Healthcare AI | Computer vision preprocessing and neural network image classification |
-| 📈 Demand Forecasting | Supply Chain / Analytics | Time-series trend analysis and business demand projection |
-Note: Developed for learning and demonstration using synthetic/demo datasets.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=varshiniv-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C9A7FF&icon_color=BB9AF7&text_color=D8D3E8" />
 
-📊 GitHub Analytics & Activity
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=varshiniv-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C9A7FF&text_color=D8D3E8" />
 
-⭐ Thanks for visiting my profile! Let's build something awesome together.
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=varshiniv-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=BB9AF7&fire=C9A7FF&currStreakLabel=C9A7FF" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=varshiniv-dev&bg_color=0D1117&color=C9A7FF&line=9D7CD8&point=E0C3FC&area=true&hide_border=true" />
+
+</div>
 
 ---
 
-### What Makes This Look Like Your Reference Screenshot:
-1. **Tokyo Night Color Palette (`#1a1b27`, `#7aa2f7`, `#bb9af7`):** Every banner, pill, stats card, and activity graph shares the exact same dark purple/blue palette so the whole page looks unified.
-2. **Hero Header + Typing Terminal:** Combines a sleek gradient wave header with a live typing terminal line (`> hello_world();`) just like the top of the reference image.
-3. **2x2 Project Grid with Collapsible Highlights:** Places your four projects in a clean 2-column grid with badge buttons (`View Repository` & `Live Demo`) and an expandable `▸ ✦ Expand Project Features` dropdown underneath, mirroring the bottom section of your reference image.
-4. **Live Contribution Graph + Profile View Counter:** Adds visual depth at the bottom so your profile feels dynamic and active.
+## 🌱 What I'm Exploring
+
+- Building practical AI/ML applications.
+- Understanding Generative AI and Retrieval-Augmented Generation.
+- Developing full-stack applications and backend systems.
+- Exploring APIs, databases and software architecture.
+- Turning interesting ideas into working prototypes.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, discussing ideas and building meaningful projects.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/varshini-v-cs">
+<img src="https://img.shields.io/badge/LinkedIn-Varshini%20V-9D7CD8?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://varshiniv.dev">
+<img src="https://img.shields.io/badge/Website-varshiniv.dev-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="mailto:Varshiniv.dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-C9A7FF?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7956A8,50:352052,100:171126&height=110&section=footer" />
+
+**Thanks for stopping by! ✦**
+
+<sub>Learning something new. Building something meaningful. One project at a time.</sub>
+
+</div>
