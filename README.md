@@ -1,119 +1,65 @@
-# Hey, I'm Varshini V 👋
+<div align="center">
 
-🎓 Computer Science Engineering Student at GMIT, Mandya  
-💻 Frontend Developer · Python Developer · Aspiring AI/ML Developer
+# Hi there, I'm Varshini V 👋
+### Computer Science Engineering Student · Frontend & Python Developer · AI/ML Enthusiast
 
-I enjoy building interactive web experiences and experimenting with
-Python, machine learning, and AI-powered applications.
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/varshini-v-cs/)
+[![Portfolio](https://shields.io)](https://varshiniv-dev.github.io/portfolio/)
+[![Email](https://shields.io)](mailto:varshiniv.dev@gmail.com)
+[![Resume](https://shields.io)](https://drive.google.com/file/d/1ZKv3IMA4MntMW5WNwQ20yUKh-IdDXhLw/view?usp=sharing)
 
-🎨 Interested in creative interfaces, interactive experiences, and product design  
-🌱 Currently learning Node.js, Express, and PostgreSQL  
-🔭 Exploring ideas for student productivity tools  
-📍 Bangalore, Karnataka, India  
-📫 [Email Me](mailto:varshiniv.dev@gmail.com)
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+### 👩‍💻 About Me
+I am a Computer Science Engineering student at **GMIT, Mandya**, based in **Bangalore, India**. I enjoy building interactive web applications, designing clean user interfaces, and developing AI-powered tools with Python.
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+- 🌱 **Currently Learning:** Node.js, Express, and PostgreSQL
+- 💡 **Interests:** Creative Frontend Design, Interactive Web Experiences, and Practical AI/ML
+- 🔭 **Building:** Productivity tools and gamified learning platforms for students
 
 ---
 
-## 🚀 Featured Projects
+### 🛠️ Tech Stack
 
-### 🤖 [Ask My PDF Bot](https://github.com/varshiniv-dev/05_pdf_rag_bot)
-
-A PDF question-answering prototype using retrieval-augmented generation (RAG).
-
-**Tech:** Python · Streamlit · SentenceTransformers · FAISS
-
-[Live Demo](https://05-pdf-rag-bot.streamlit.app/)
-
-### 🎮 [CodexQuest](https://github.com/varshiniv-dev/codexquest)
-
-A gamified coding-learning platform featuring coding quests, XP, levels,
-badges, and an embedded Monaco code editor.
-
-**Tech:** HTML · CSS · JavaScript · Monaco Editor
-
-[Live Demo](https://varshiniv-dev.github.io/codexquest/)
-
-### 🚌 [Campus Transport Management System](https://github.com/varshiniv-dev/campus-transport-management-system)
-
-A Flask-based dashboard concept for campus bus monitoring, simulated
-location updates, traffic conditions, delay estimates, and emergency alerts.
-
-**Tech:** Python · Flask · SQLite · HTML · CSS · JavaScript
-
-[Live Demo](https://campus-transport-bus-tracking-system.onrender.com/)
-
-*Tracking and emergency scenarios are simulated.*
-
-### 🌐 [InterestVerse](https://github.com/varshiniv-dev/InterestVerse-Community-Platform)
-
-An interest-based community platform concept developed during college
-technical training.
-
-**Tech:** HTML · CSS · JavaScript
-
-[Live Demo](https://varshiniv-dev.github.io/InterestVerse-Community-Platform)
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) |
+| **Frameworks & Libraries** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) |
+| **Tools & Databases** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) |
 
 ---
 
-## 🧠 AI & Machine Learning Projects
+### 🚀 Featured Projects
 
-As part of my AI internship, I developed project prototypes involving:
-
-- **Fraud Detection** — fraud-risk classification and model evaluation.
-- **Dynamic Pricing** — an educational pricing prediction prototype.
-- **Medical Image Classification** — an image-classification prototype.
-- **Demand Forecasting** — a time-series/business-demand prediction prototype.
-
-These projects were developed for learning and demonstration using
-demo or synthetic datasets; they are not validated production systems.
-
-Explore the individual repositories in my GitHub profile.
-
----
-## 📄 Resume
-
-[View My Resume](https://drive.google.com/file/d/1ZKv3IMA4MntMW5WNwQ20yUKh-IdDXhLw/view?usp=sharing)
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **🤖 Ask My PDF Bot** | Document Q&A assistant powered by Retrieval-Augmented Generation (RAG) and semantic vector search. | `Python` `Streamlit` `FAISS` `SentenceTransformers` | [Code](https://github.com/varshiniv-dev/05_pdf_rag_bot) · [Live Demo](https://05-pdf-rag-bot.streamlit.app/) |
+| **🎮 CodexQuest** | Gamified coding platform featuring interactive quests, XP progression, badges, and an embedded code editor. | `HTML5` `CSS3` `JavaScript` `Monaco Editor` | [Code](https://github.com/varshiniv-dev/codexquest) · [Live Demo](https://varshiniv-dev.github.io/codexquest/) |
+| **🚌 Campus Transport System** | Real-time campus bus monitoring dashboard with simulated GPS tracking, delay estimates, and emergency alerts. | `Python` `Flask` `SQLite` `JavaScript` | [Code](https://github.com/varshiniv-dev/campus-transport-management-system) · [Live Demo](https://campus-transport-bus-tracking-system.onrender.com/) |
+| **🌐 InterestVerse** | Community platform connecting users around shared interests, built during college technical training. | `HTML5` `CSS3` `JavaScript` | [Code](https://github.com/varshiniv-dev/InterestVerse-Community-Platform) · [Live Demo](https://varshiniv-dev.github.io/InterestVerse-Community-Platform) |
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://readmestats.999857.xyz/api?username=varshiniv-dev&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=varshiniv-dev&theme=tokyonight)
-
----
-
-## 🤝 Connect With Me
-
-💼 [LinkedIn](https://www.linkedin.com/in/varshini-v-cs/)  
-🌐 [Portfolio](https://varshiniv-dev.github.io/portfolio/)  
-📧 [Email](mailto:varshiniv.dev@gmail.com)
+### 🧠 AI & Machine Learning Prototypes
+During my AI internship, I built end-to-end ML prototypes using demo and synthetic datasets to explore predictive modeling and computer vision:
+- **Fraud Detection:** Classification pipeline for identifying high-risk transactions and evaluating precision/recall trade-offs.
+- **Dynamic Pricing:** Regression-based pricing optimization model for fluctuating market demand.
+- **Medical Image Classification:** Deep learning workflow for categorizing medical imaging datasets.
+- **Demand Forecasting:** Time-series modeling to project future inventory and business demand.
 
 ---
 
-⭐ Thanks for visiting my profile!
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://999857.xyz" height="175" alt="GitHub Stats" />
+  <img src="https://demolab.com" height="175" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Thanks for stopping by! Feel free to check out my repositories or reach out to collaborate.</sub>
+</div>
