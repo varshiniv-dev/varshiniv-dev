@@ -1,65 +1,199 @@
 <div align="center">
 
-# Hi there, I'm Varshini V 👋
-### Computer Science Engineering Student · Frontend & Python Developer · AI/ML Enthusiast
+  <!-- Animated Hero Banner (Tokyo Night Theme) -->
+  <a href="https://github.com">
+    <img src="https://vercel.app" width="100%" alt="Varshini V Header Banner" />
+  </a>
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/varshini-v-cs/)
-[![Portfolio](https://shields.io)](https://varshiniv-dev.github.io/portfolio/)
-[![Email](https://shields.io)](mailto:varshiniv.dev@gmail.com)
-[![Resume](https://shields.io)](https://drive.google.com/file/d/1ZKv3IMA4MntMW5WNwQ20yUKh-IdDXhLw/view?usp=sharing)
+  <!-- Typing SVG Subtitle -->
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- Status Pill Badges -->
+  <p>
+    <img src="https://shields.io" alt="Education" />
+    <img src="https://shields.io" alt="Focus" />
+    <img src="https://shields.io" alt="Mindset" />
+  </p>
+
+  <!-- Social & Action Pill Buttons -->
+  <p>
+    <a href="https://linkedin.com">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+    <a href="https://github.io">
+      <img src="https://shields.io" alt="Portfolio" />
+    </a>
+    <a href="https://google.com">
+      <img src="https://shields.io" alt="Resume" />
+    </a>
+    <a href="mailto:varshiniv.dev@gmail.com">
+      <img src="https://shields.io" alt="Email" />
+    </a>
+  </p>
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
-I am a Computer Science Engineering student at **GMIT, Mandya**, based in **Bangalore, India**. I enjoy building interactive web applications, designing clean user interfaces, and developing AI-powered tools with Python.
+## ✦ About Me
 
-- 🌱 **Currently Learning:** Node.js, Express, and PostgreSQL
-- 💡 **Interests:** Creative Frontend Design, Interactive Web Experiences, and Practical AI/ML
-- 🔭 **Building:** Productivity tools and gamified learning platforms for students
+<img align="right" width="280" src="https://giphy.com" alt="Coding Animation" />
 
----
+I'm **Varshini V**, a Computer Science & Engineering undergraduate at **GMIT, Mandya**, based in **Bangalore, Karnataka, India** 📍.
 
-### 🛠️ Tech Stack
+I enjoy turning creative ideas into interactive web experiences and exploring how **Python, Machine Learning, and Generative AI** solve real-world problems.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white) |
-| **Frameworks & Libraries** | ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) |
-| **Tools & Databases** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white) |
+- 🎨 **Design-Driven:** Passionate about clean interfaces, interactive experiences, and thoughtful product design.
+- 🌱 **Currently Learning:** `Node.js`, `Express`, and `PostgreSQL` to build end-to-end full-stack apps.
+- 🔭 **Exploring:** Ideas for smart student productivity tools and gamified learning platforms.
+- ⚡ **Fun Fact:** I love combining aesthetics with code—whether it's a gamified editor or a sleek dashboard.
+
+<br clear="right"/>
 
 ---
 
-### 🚀 Featured Projects
+## 🛠 Tech Stack
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🤖 Ask My PDF Bot** | Document Q&A assistant powered by Retrieval-Augmented Generation (RAG) and semantic vector search. | `Python` `Streamlit` `FAISS` `SentenceTransformers` | [Code](https://github.com/varshiniv-dev/05_pdf_rag_bot) · [Live Demo](https://05-pdf-rag-bot.streamlit.app/) |
-| **🎮 CodexQuest** | Gamified coding platform featuring interactive quests, XP progression, badges, and an embedded code editor. | `HTML5` `CSS3` `JavaScript` `Monaco Editor` | [Code](https://github.com/varshiniv-dev/codexquest) · [Live Demo](https://varshiniv-dev.github.io/codexquest/) |
-| **🚌 Campus Transport System** | Real-time campus bus monitoring dashboard with simulated GPS tracking, delay estimates, and emergency alerts. | `Python` `Flask` `SQLite` `JavaScript` | [Code](https://github.com/varshiniv-dev/campus-transport-management-system) · [Live Demo](https://campus-transport-bus-tracking-system.onrender.com/) |
-| **🌐 InterestVerse** | Community platform connecting users around shared interests, built during college technical training. | `HTML5` `CSS3` `JavaScript` | [Code](https://github.com/varshiniv-dev/InterestVerse-Community-Platform) · [Live Demo](https://varshiniv-dev.github.io/InterestVerse-Community-Platform) |
+### ❖ Languages & Markup
+<p>
+  <img src="https://skillicons.dev" alt="Languages" />
+</p>
+
+`Python` · `JavaScript` · `HTML5` · `CSS3` · `SQL`
+
+### ❖ Frameworks & Libraries
+<p>
+  <img src="https://skillicons.dev" alt="Frameworks" />
+  <img src="https://shields.io" height="46" alt="Streamlit" />
+  <img src="https://shields.io" height="46" alt="Pandas" />
+  <img src="https://shields.io" height="46" alt="NumPy" />
+</p>
+
+`React` · `Flask` · `Streamlit` · `Pandas` · `NumPy`
+
+### ❖ IDEs, Databases & Developer Tools
+<p>
+  <img src="https://skillicons.dev" alt="Tools" />
+</p>
+
+`VS Code` · `Git` · `GitHub` · `SQLite`
+
+### ❖ Core Foundations
+`Retrieval-Augmented Generation (RAG)` · `Vector Search (FAISS)` · `REST APIs` · `UI/UX Prototyping` · `Data Analysis`
 
 ---
 
-### 🧠 AI & Machine Learning Prototypes
-During my AI internship, I built end-to-end ML prototypes using demo and synthetic datasets to explore predictive modeling and computer vision:
-- **Fraud Detection:** Classification pipeline for identifying high-risk transactions and evaluating precision/recall trade-offs.
-- **Dynamic Pricing:** Regression-based pricing optimization model for fluctuating market demand.
-- **Medical Image Classification:** Deep learning workflow for categorizing medical imaging datasets.
-- **Demand Forecasting:** Time-series modeling to project future inventory and business demand.
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <!-- Project Card 1 -->
+      <a href="https://github.com/05_pdf_rag_bot">
+        <img src="https://vercel.app" width="100%" />
+      </a>
+      <h3>🤖 Ask My PDF Bot</h3>
+      <p><sub>AI-POWERED RAG APPLICATION</sub></p>
+      <p>Upload any PDF document and ask natural-language questions powered by semantic vector retrieval.</p>
+      <p>
+        <code>Python</code> <code>Streamlit</code> <code>FAISS</code> <code>SentenceTransformers</code>
+      </p>
+      <p>
+        <a href="https://github.com/05_pdf_rag_bot"><img src="https://shields.io" /></a>
+        <a href="https://streamlit.app"><img src="https://shields.io" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <!-- Project Card 2 -->
+      <a href="https://github.com/codexquest">
+        <img src="https://vercel.app" width="100%" />
+      </a>
+      <h3>🎮 CodexQuest</h3>
+      <p><sub>GAMIFIED CODING PLATFORM</sub></p>
+      <p>Interactive coding-learning platform with quests, XP progression, badges, and an embedded Monaco editor.</p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Monaco Editor</code>
+      </p>
+      <p>
+        <a href="https://github.com/codexquest"><img src="https://shields.io" /></a>
+        <a href="https://github.io"><img src="https://shields.io" /></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <!-- Project Card 3 -->
+      <a href="https://github.com/campus-transport-management-system">
+        <img src="https://vercel.app" width="100%" />
+      </a>
+      <h3>🚌 Campus Transport System</h3>
+      <p><sub>FULL-STACK FLASK DASHBOARD</sub></p>
+      <p>Dashboard concept for campus bus monitoring, simulated live GPS updates, delay estimates, and emergency alerts.</p>
+      <p>
+        <code>Python</code> <code>Flask</code> <code>SQLite</code> <code>JavaScript</code>
+      </p>
+      <p>
+        <a href="https://github.com/campus-transport-management-system"><img src="https://shields.io" /></a>
+        <a href="https://onrender.com"><img src="https://shields.io" /></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <!-- Project Card 4 -->
+      <a href="https://github.com/InterestVerse-Community-Platform">
+        <img src="https://vercel.app" width="100%" />
+      </a>
+      <h3>🌐 InterestVerse</h3>
+      <p><sub>COMMUNITY WEB PLATFORM</sub></p>
+      <p>Interest-based community discovery platform built during college technical training to connect peers.</p>
+      <p>
+        <code>HTML5</code> <code>CSS3</code> <code>JavaScript</code>
+      </p>
+      <p>
+        <a href="https://github.com/InterestVerse-Community-Platform"><img src="https://shields.io" /></a>
+        <a href="https://github.io"><img src="https://shields.io" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>▸ ✦ Expand Project Features & Technical Highlights</b></summary>
+  <br/>
+  <ul>
+    <li><b>Ask My PDF Bot:</b> Extracts PDF text, splits into overlapping chunks, embeds via <code>SentenceTransformers</code>, and indexes in <code>FAISS</code> for fast Q&A.</li>
+    <li><b>CodexQuest:</b> Integrates VS Code's <code>Monaco Editor</code> directly in the browser with client-side XP tracking and badge unlocks.</li>
+    <li><b>Campus Transport System:</b> Built with <code>Flask</code> & <code>SQLite</code>; simulates bus routes, traffic delays, and campus emergency broadcasts.</li>
+    <li><b>InterestVerse:</b> Responsive multi-page UI built with semantic <code>HTML5</code>, custom <code>CSS3</code> layouts, and vanilla <code>JavaScript</code>.</li>
+  </ul>
+</details>
 
 ---
 
-### 📊 GitHub Analytics
+## 🧠 AI & Machine Learning Internship Prototypes
 
-<div align="center">
-  <img src="https://999857.xyz" height="175" alt="GitHub Stats" />
-  <img src="https://demolab.com" height="175" alt="GitHub Streak" />
-</div>
+During my AI internship, I built end-to-end machine learning prototypes using demo and synthetic datasets:
+
+| Prototype | Domain | Key Focus |
+| :--- | :--- | :--- |
+| **🛡️ Fraud Detection** | FinTech / Security | Risk classification, imbalanced dataset handling, and precision-recall evaluation |
+Use code with caution.
+| 💰 Dynamic Pricing | E-Commerce / Economics | Predictive pricing optimization based on demand variables |
+| 🩺 Medical Image Classification | Healthcare AI | Computer vision preprocessing and neural network image classification |
+| 📈 Demand Forecasting | Supply Chain / Analytics | Time-series trend analysis and business demand projection |
+Note: Developed for learning and demonstration using synthetic/demo datasets.
+
+📊 GitHub Analytics & Activity
+
+⭐ Thanks for visiting my profile! Let's build something awesome together.
 
 ---
 
-<div align="center">
-  <sub>Thanks for stopping by! Feel free to check out my repositories or reach out to collaborate.</sub>
-</div>
+### What Makes This Look Like Your Reference Screenshot:
+1. **Tokyo Night Color Palette (`#1a1b27`, `#7aa2f7`, `#bb9af7`):** Every banner, pill, stats card, and activity graph shares the exact same dark purple/blue palette so the whole page looks unified.
+2. **Hero Header + Typing Terminal:** Combines a sleek gradient wave header with a live typing terminal line (`> hello_world();`) just like the top of the reference image.
+3. **2x2 Project Grid with Collapsible Highlights:** Places your four projects in a clean 2-column grid with badge buttons (`View Repository` & `Live Demo`) and an expandable `▸ ✦ Expand Project Features` dropdown underneath, mirroring the bottom section of your reference image.
+4. **Live Contribution Graph + Profile View Counter:** Adds visual depth at the bottom so your profile feels dynamic and active.
