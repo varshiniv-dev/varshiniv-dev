@@ -205,7 +205,7 @@ I'm always interested in learning, collaborating, discussing ideas and building 
 </a>
 
 <a href="https://varshiniv.dev">
-<img src="https://img.shields.io/badge/Website-varshiniv.dev-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Website-https://varshiniv-dev.github.io/portfolio/-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="mailto:Varshiniv.dev@gmail.com">
