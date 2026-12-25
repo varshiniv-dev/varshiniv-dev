@@ -204,8 +204,8 @@ I'm always interested in learning, collaborating, discussing ideas and building 
 <img src="https://img.shields.io/badge/LinkedIn-Varshini%20V-9D7CD8?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="https://varshiniv.dev">
-<img src="https://img.shields.io/badge/Website-https://varshiniv-dev.github.io/portfolio/-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<<a href="https://varshiniv-dev.github.io/portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-BB9AF7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <a href="mailto:Varshiniv.dev@gmail.com">
